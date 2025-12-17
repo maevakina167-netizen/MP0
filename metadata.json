@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Chez Renaud - Salon de Coiffure Abidjan",
+  "description": "Site vitrine professionnel pour le salon de coiffure Chez Renaud à Abidjan, Côte d'Ivoire. Prise de rendez-vous, services de coiffure et contact WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
